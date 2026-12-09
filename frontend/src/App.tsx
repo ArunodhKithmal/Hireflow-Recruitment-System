@@ -10,6 +10,7 @@ import {
   Chip,
 } from "@mui/material";
 
+import JobList from "./components/JobList";
 import WorkOutlineIcon from "@mui/icons-material/Work";
 
 function App() {
@@ -72,6 +73,7 @@ function App() {
             </Button>
           </Stack>
         </Box>
+        <JobList />
       </Container>
     </>
   );
